@@ -1,6 +1,6 @@
 # Reverse-seared Mangalitsa pork chop with crackling, chips and buttered peas
 
-A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon steel pan, served with separate air-fried crackling, triple-cooked chips and petits pois with shallot and watercress.
+A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon steel pan, served with separate air-fried crackling, crispy oven chips and petits pois with shallot and watercress.
 
 **Serves:** 2, sharing one 500g bone-in chop (scale up for larger portions)
 
@@ -16,10 +16,10 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 - 15g unsalted butter, optional
 - Dijon mustard, to serve
 
-### Triple-cooked chips
+### Crispy oven chips
 
-- 500–600g Maris Piper potatoes
-- Neutral frying oil or beef dripping, enough for deep-frying
+- 500–600g frozen McCain oven chips
+- Beef tallow or another rendered animal fat, such as Mangalitsa lard
 - Sea salt
 
 ### Buttered peas with shallot and watercress
@@ -39,7 +39,7 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 - Carbon steel frying pan (such as a De Buyer Mineral B)
 - Air fryer
 - Small saucepan with a lid
-- Deep fryer or a suitable heavy-based pan for the chips
+- Microwave and microwave-safe plastic container with a lid
 
 ## Method
 
@@ -51,15 +51,14 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 4. Cook until the internal temperature reaches approximately 60°C. Allow roughly 45–70 minutes, but use temperature rather than time; starting temperature, thickness and oven accuracy will affect the cooking time.
 5. Proceed straight to the pan-finish stage below when the chop reaches 60°C.
 
-### 2. Prepare the triple-cooked chips
+### 2. Prepare the crispy oven chips
 
-1. Peel the potatoes and cut into thick, approximately 2cm chips. Rinse under cold water.
-2. Simmer gently in lightly salted water until tender and beginning to roughen at the edges, but still holding their shape.
-3. Carefully drain onto a wire rack. Cool, then refrigerate uncovered until cold and thoroughly dry.
-4. Fry in batches at 130°C for approximately 5–8 minutes, until a pale crust forms without significant browning.
-5. Drain onto a rack, cool and refrigerate again. Finish the chips just before serving at 180°C until golden and crisp. Drain and season with sea salt.
-
-Do not overcrowd the fryer, and ensure the chips are dry before putting them into hot fat.
+1. Put the frozen McCain oven chips into a microwave-safe plastic container and briefly run warm water over them. Drain thoroughly.
+2. Put the lid on and shake vigorously for 30 seconds to break up and roughen the surfaces of the chips. **They must still be frozen in the middle at this stage**, otherwise they will turn into mash.
+3. Microwave on high for 5 minutes, with the lid removed or vented so that steam can escape.
+4. Spread the chips out and let them air dry until all the steam has escaped and the surfaces are dry.
+5. Air fry until perfectly golden and crisp, shaking the basket occasionally for even colouring.
+6. Toss the hot chips in a little melted beef tallow or other rendered animal fat, season with sea salt and serve immediately.
 
 ### 3. Make the crackling
 
@@ -99,7 +98,7 @@ The peas should be glossy, lightly coated in buttery cooking liquor and bright g
 
 ## Serving
 
-Carve the pork into thick slices and serve with the crackling, triple-cooked chips, buttered peas and a little Dijon mustard. A fried egg is optional, but the pork and crackling are rich enough on their own.
+Carve the pork into thick slices and serve with the crackling, crispy oven chips, buttered peas and a little Dijon mustard. A fried egg is optional, but the pork and crackling are rich enough on their own.
 
 A full-bodied white Burgundy should be an excellent accompaniment. Serve at around 12–13°C.
 
