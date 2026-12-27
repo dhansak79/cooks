@@ -54,8 +54,8 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 1. Pat the chop dry and season with sea salt. If time allows, leave it uncovered in the fridge for an hour or two.
 2. Leave the fat cap attached to the chop. Preheat the oven to 100°C.
 3. Place the chop on a wire rack over a tray. Insert a probe into the centre of the thickest part of the meat, avoiding the bone and large pockets of fat.
-4. Cook until the internal temperature reaches approximately 60°C. Allow roughly 45–70 minutes, but use temperature rather than time; starting temperature, thickness and oven accuracy will affect the cooking time.
-5. Proceed straight to the pan-finish stage below when the chop reaches 60°C.
+4. Cook until the internal temperature reaches approximately 57°C. Use temperature rather than time; starting temperature, thickness and oven accuracy will affect the cooking time.
+5. Remove the chop at 57°C and proceed straight to the pan-finish stage below. This leaves headroom for the internal temperature to rise while rendering the fat cap and searing.
 
 ### 2. Prepare the crispy oven chips
 
@@ -80,12 +80,13 @@ Times will vary according to the thickness of the skin. No additional oil is nee
 
 ### 4. Finish the pork in the pan
 
-1. Preheat the carbon steel pan to a surface temperature of approximately 150–160°C.
+1. Remove the wired oven probe before searing to avoid damaging the cable. Preheat the carbon steel pan to a surface temperature of approximately 150–160°C.
 2. Hold the chop fat-side down with tongs for 3–5 minutes, or until the fat is golden and well rendered.
-3. Raise the pan surface temperature to approximately 190–200°C. Sear both faces, turning as necessary for even browning and monitoring the internal temperature.
-4. Reduce the heat, add the thyme and garlic, and baste with the rendered pork fat. Add a small knob of unsalted butter if desired.
-5. Confirm the centre reaches 70°C for at least 2 minutes, or an equivalent safe combination of 65°C for at least 10 minutes. Use the probe to verify the temperature and hold time, including during resting. If necessary, return the chop to a low oven to complete the cooking.
-6. Rest briefly before carving into thick slices.
+3. Raise the pan surface temperature to approximately 190–200°C. Sear each face for around 60 seconds, adjusting as necessary for even browning.
+4. Reduce the heat, add the thyme and garlic, and baste briefly with the rendered pork fat. Add a small knob of unsalted butter if desired.
+5. Transfer to a warm plate and reinsert the clean probe through the side into the centre of the thickest part, avoiding the bone and fat pockets. Monitor carryover cooking.
+6. Confirm the centre reaches 65°C for at least 10 minutes, or an equivalent safe combination of 70°C for at least 2 minutes. If carryover is insufficient, return the chop to the oven with the probe inserted to complete cooking. The full time at or above the selected temperature must be measured.
+7. If holding briefly after the pork has reached the required safe time and temperature, the oven can be reduced to approximately 70°C, provided its actual temperature is verified. This reduces further cooking while the accompaniments are finished. Rest briefly before carving into thick slices.
 
 The pan should be hot enough to colour the meat without burning the rendered fat or the butter. See the [Food Standards Agency's cooking time and temperature guidance](https://www.food.gov.uk/sites/default/files/media/document/prove-it.pdf).
 
