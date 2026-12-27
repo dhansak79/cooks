@@ -2,6 +2,8 @@
 
 A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon steel pan, served with separate air-fried crackling, fried eggs, crispy oven chips and petits pois with shallot and watercress.
 
+<img src="images/mangalitsa-pork-chop/finished-plate.jpg" alt="Sliced Mangalitsa pork with a fried egg, golden chips and buttered peas" width="420">
+
 **Serves:** 2, sharing one 500g bone-in chop (scale up for larger portions)
 
 ## Ingredients
@@ -79,6 +81,8 @@ Check the progress of the accompaniments when the core reaches 40–45°C. If th
 
 ### 3. Make the crackling
 
+<img src="images/mangalitsa-pork-chop/crackling.jpg" alt="Golden, puffed Mangalitsa crackling from the air fryer" width="420">
+
 1. Trim excess fat from the underside of the detached skin, leaving approximately 5mm attached. Reserve the trimmings for rendering into lard.
 2. Pat the skin very dry. Score the skin at 5–10mm intervals, cutting through the rind but not all the way through the fat.
 3. Rub the skin with fine sea salt.
@@ -91,6 +95,8 @@ Check the progress of the accompaniments when the core reaches 40–45°C. If th
 Times will vary according to the thickness of the skin. No additional oil is needed.
 
 ### 4. Finish the pork in the pan
+
+<img src="images/mangalitsa-pork-chop/seared-chop.jpg" alt="Bone-in Mangalitsa pork chop with a golden brown crust and rendered fat cap" width="420">
 
 1. Remove the wired oven probe before searing to avoid damaging the cable. Preheat the carbon steel pan to a surface temperature of approximately 170°C.
 2. Hold the chop fat-side down with tongs for 3–5 minutes. If rendering is slow, increase the pan temperature towards 185–190°C. Aim for a golden exterior and softened fat rather than trying to render away the entire fat cap.
@@ -123,6 +129,8 @@ The peas should be glossy, lightly coated in buttery cooking liquor and bright g
 4. Season lightly with sea salt and black pepper, and serve immediately.
 
 ## Serving
+
+<img src="images/mangalitsa-pork-chop/sliced-pork.jpg" alt="Carved slices of Mangalitsa pork with a browned edge and generous fat cap" width="420">
 
 Carve the pork into thick slices and serve each portion with a fried egg, crispy oven chips, buttered peas and a little Dijon mustard. Serve the crackling alongside or as a starter while the rest of the meal cooks.
 
