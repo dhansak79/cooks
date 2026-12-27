@@ -31,7 +31,7 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 ### Buttered peas with shallot and watercress
 
 - 200g frozen petits pois
-- 1 small shallot, finely diced
+- 1 small shallot, finely sliced or diced
 - 40g unsalted butter, divided into two 20g portions
 - 50ml chicken stock, preferably low-salt
 - 40g watercress, coarse stems removed
@@ -43,9 +43,18 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 - Oven and wire rack
 - Digital meat thermometer
 - Carbon steel frying pan (such as a De Buyer Mineral B)
+- Tongs and an optional steak weight
 - Air fryer
 - Small saucepan with a lid
 - Microwave and microwave-safe plastic container with a lid
+
+## Cooking order
+
+With a single air fryer, **make the crackling first**. It can cool uncovered on a rack and be served at room temperature (or eaten as a starter). Prepare the shallot and stock base and microwave the chips in advance. Allow the chips to steam dry while the crackling cooks.
+
+Start the pork's oven stage when the crackling is well underway, rather than trying to finish both at the same time. Allow about 15 minutes of air-frying for the chips, starting them once the crackling is out of the basket. Aim to render and sear the pork during the final few minutes of the chips' cooking time, then finish the peas and fry the eggs while the pork rests.
+
+The core temperature determines the pork's cooking schedule; the timings for the accompaniments are approximate. If the pork finishes cooking sooner than expected, use the brief hot-holding option below.
 
 ## Method
 
@@ -55,7 +64,9 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 2. Leave the fat cap attached to the chop. Preheat the oven to 100°C.
 3. Place the chop on a wire rack over a tray. Insert a probe into the centre of the thickest part of the meat, avoiding the bone and large pockets of fat.
 4. Cook until the internal temperature reaches approximately 57°C. Use temperature rather than time; starting temperature, thickness and oven accuracy will affect the cooking time.
-5. Remove the chop at 57°C and proceed straight to the pan-finish stage below. This leaves headroom for the internal temperature to rise while rendering the fat cap and searing.
+5. Remove the chop at approximately 57°C and proceed straight to the pan-finish stage below. This leaves headroom for the internal temperature to rise while rendering the fat cap and searing.
+
+Check the progress of the accompaniments when the core reaches 40–45°C. If the air fryer is running behind, a modest reduction in the oven setting (e.g. to 85°C) can slow the final part of the approach for a short delay while the pork continues cooking. The centre continues to warm during an oven temperature reduction because the outside of the chop is hotter than the centre; do not wait until the last moment to adjust the heat. Do not use 57°C as a prolonged holding temperature for partially cooked pork. If the accompaniments need substantially longer, finish cooking the pork to the safe time–temperature combination and hold it briefly as described below.
 
 ### 2. Prepare the crispy oven chips
 
@@ -63,7 +74,7 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 2. Put the lid on and shake vigorously for 30 seconds to break up and roughen the surfaces of the chips. **They must still be frozen in the middle at this stage**, otherwise they will turn into mash.
 3. Microwave on high for 5 minutes, with the lid removed or vented so that steam can escape.
 4. Spread the chips out and let them air dry until all the steam has escaped and the surfaces are dry.
-5. Air fry until perfectly golden and crisp, shaking the basket occasionally for even colouring.
+5. Air fry until perfectly golden and crisp, in three 5-minute stints as a starting point, shaking the basket between each stint. Adjust the total time according to the colour and crispness of the chips.
 6. Toss the hot chips in a little melted beef tallow or other rendered animal fat, season with sea salt and serve immediately.
 
 ### 3. Make the crackling
@@ -72,21 +83,22 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 2. Pat the skin very dry. Score the skin at 5–10mm intervals, cutting through the rind but not all the way through the fat.
 3. Rub the skin with fine sea salt.
 4. Place skin-side up in the air fryer basket, in a single layer. Cut into smaller pieces if necessary so that it fits securely.
-5. Air fry at 160°C for approximately 20 minutes to render some of the fat.
-6. Increase to 200°C for a further 10–20 minutes, or until blistered and crisp. Check frequently and carefully drain accumulated fat if necessary, in accordance with the air fryer's instructions.
-7. Rest on a wire rack, uncovered, so the crackling retains its crispness.
+5. Air fry at 160°C for approximately 10–15 minutes, checking the skin after 10 minutes. It should start to curl, render fat and turn golden.
+6. Increase to 200°C for about 5 minutes, until the skin puffs and blisters. Check frequently and carefully drain accumulated fat if necessary, in accordance with the air fryer's instructions.
+7. Once the crackling is golden and puffed, reduce to 170°C for a further 3–5 minutes if needed to dry it out without excessive browning.
+8. Cool uncovered on a wire rack for about 5 minutes before testing the texture. It should be rigid and snap rather than bend. It will crisp as it cools, so give it time before returning it to the air fryer. Remove the crackling and free the basket for the chips.
 
 Times will vary according to the thickness of the skin. No additional oil is needed.
 
 ### 4. Finish the pork in the pan
 
-1. Remove the wired oven probe before searing to avoid damaging the cable. Preheat the carbon steel pan to a surface temperature of approximately 150–160°C.
-2. Hold the chop fat-side down with tongs for 3–5 minutes, or until the fat is golden and well rendered.
-3. Raise the pan surface temperature to approximately 190–200°C. Sear each face for around 60 seconds, adjusting as necessary for even browning.
+1. Remove the wired oven probe before searing to avoid damaging the cable. Preheat the carbon steel pan to a surface temperature of approximately 170°C.
+2. Hold the chop fat-side down with tongs for 3–5 minutes. If rendering is slow, increase the pan temperature towards 185–190°C. Aim for a golden exterior and softened fat rather than trying to render away the entire fat cap.
+3. Pat away any surface moisture. Raise the pan surface temperature towards 210–220°C for a short, intense sear, reducing the heat if the rendered fat begins smoking heavily. Sear each face for about 45–60 seconds, or until a deep golden crust develops. A steak weight can improve contact; let it rest on the chop under its own weight without pressing down.
 4. Reduce the heat, add the thyme and garlic, and baste briefly with the rendered pork fat. Add a small knob of unsalted butter if desired.
-5. Transfer to a warm plate and reinsert the clean probe through the side into the centre of the thickest part, avoiding the bone and fat pockets. Monitor carryover cooking.
+5. Transfer to a warm plate and rest uncovered for around 5–10 minutes, reinserting the clean probe through the side into the centre of the thickest part, avoiding the bone and fat pockets. Monitor carryover cooking while finishing the accompaniments.
 6. Confirm the centre reaches 65°C for at least 10 minutes, or an equivalent safe combination of 70°C for at least 2 minutes. If carryover is insufficient, return the chop to the oven with the probe inserted to complete cooking. The full time at or above the selected temperature must be measured.
-7. If holding briefly after the pork has reached the required safe time and temperature, the oven can be reduced to approximately 70°C, provided its actual temperature is verified. This reduces further cooking while the accompaniments are finished. Rest briefly before carving into thick slices.
+7. If holding briefly after the pork has reached the required safe time and temperature, the oven can be reduced to approximately 70°C, provided its actual temperature is verified. This reduces further cooking while the accompaniments are finished. Carve into thick slices only after the required cooking time and temperature have been verified.
 
 The pan should be hot enough to colour the meat without burning the rendered fat or the butter. See the [Food Standards Agency's cooking time and temperature guidance](https://www.food.gov.uk/sites/default/files/media/document/prove-it.pdf).
 
@@ -94,12 +106,12 @@ The pan should be hot enough to colour the meat without burning the rendered fat
 
 The important part is to use a small saucepan rather than a wide frying pan. The peas are shallow-braised, not boiled in a large quantity of stock.
 
-1. Sweat the finely diced shallot in 20g of butter over a very low heat for 10–15 minutes until completely soft and translucent, without browning.
+1. Sweat the finely sliced or diced shallot in 20g of butter over a very low heat for 10–15 minutes until completely soft and translucent, without browning.
 2. Add 50ml of chicken stock. Bring to a gentle simmer. This base can be made in advance and chilled if necessary.
 3. Just before serving, add the frozen petits pois. Cover and simmer for 3–4 minutes, stirring occasionally, until tender. Add a splash of water only if necessary.
 4. Remove the lid and allow any excess liquid to evaporate briefly. If there is still too much liquid, spoon some out rather than overcooking the peas.
 5. Fold through the watercress and allow it to wilt slightly.
-6. Remove from the heat and stir in the remaining 20g of cold butter, followed by a few drops of lemon juice. Taste before seasoning.
+6. Remove from the heat and stir in as much of the remaining 20g of cold butter as needed for a glossy coating, followed by a few drops of lemon juice. Taste before seasoning.
 
 The peas should be glossy, lightly coated in buttery cooking liquor and bright green, without a pool of stock on the plate.
 
@@ -112,9 +124,16 @@ The peas should be glossy, lightly coated in buttery cooking liquor and bright g
 
 ## Serving
 
-Carve the pork into thick slices and serve each portion with a fried egg, crackling, crispy oven chips, buttered peas and a little Dijon mustard.
+Carve the pork into thick slices and serve each portion with a fried egg, crispy oven chips, buttered peas and a little Dijon mustard. Serve the crackling alongside or as a starter while the rest of the meal cooks.
 
 A full-bodied white Burgundy should be an excellent accompaniment. Serve at around 12–13°C.
+
+## Notes from the first cook
+
+- The separate crackling worked particularly well using three air-fryer temperatures: 160°C to render, 200°C to puff, and 170°C to finish drying. It was eaten as a starter before the main course.
+- The original oven was set to 100°C. The probe initially went from 8°C to 14°C in 10 minutes, then rose past the intended 57°C pull point to 60°C even while the oven door was open. The core was around 58°C before the pan finish. Plan the air-fryer sequence earlier to avoid this bottleneck.
+- Rendering at 170°C proved slower than expected. Raising the heat for a short, intense sear and using a steak weight produced a well-coloured crust. The temperatures above are working targets, not a record of the exact measured final sear temperature.
+- The 15-minute chip sequence (three 5-minute stints) is a useful starting point, not a fixed cooking time.
 
 ## Notes for next time
 
