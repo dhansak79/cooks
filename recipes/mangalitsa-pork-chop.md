@@ -1,6 +1,6 @@
-# Reverse-seared Mangalitsa pork chop with crackling, chips and buttered peas
+# Reverse-seared Mangalitsa pork chop with crackling, fried eggs, chips and buttered peas
 
-A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon steel pan, served with separate air-fried crackling, crispy oven chips and petits pois with shallot and watercress.
+A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon steel pan, served with separate air-fried crackling, fried eggs, crispy oven chips and petits pois with shallot and watercress.
 
 **Serves:** 2, sharing one 500g bone-in chop (scale up for larger portions)
 
@@ -15,6 +15,12 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 - 2 sprigs of thyme
 - 15g unsalted butter, optional
 - Dijon mustard, to serve
+
+### Fried eggs
+
+- 2 eggs
+- A little rendered Mangalitsa pork fat or clarified butter
+- Sea salt and freshly ground black pepper
 
 ### Crispy oven chips
 
@@ -96,9 +102,16 @@ The important part is to use a small saucepan rather than a wide frying pan. The
 
 The peas should be glossy, lightly coated in buttery cooking liquor and bright green, without a pool of stock on the plate.
 
+### 6. Fry the eggs
+
+1. Heat a little rendered Mangalitsa pork fat or clarified butter in a separate frying pan over medium heat.
+2. Crack in the eggs and fry gently until the whites are set and the edges are lightly crisp.
+3. Spoon a little hot fat over any unset white, leaving the yolks runny. Use British Lion eggs if serving with runny yolks.
+4. Season lightly with sea salt and black pepper, and serve immediately.
+
 ## Serving
 
-Carve the pork into thick slices and serve with the crackling, crispy oven chips, buttered peas and a little Dijon mustard. A fried egg is optional, but the pork and crackling are rich enough on their own.
+Carve the pork into thick slices and serve each portion with a fried egg, crackling, crispy oven chips, buttered peas and a little Dijon mustard.
 
 A full-bodied white Burgundy should be an excellent accompaniment. Serve at around 12–13°C.
 
