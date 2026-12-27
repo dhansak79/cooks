@@ -1,0 +1,111 @@
+# Reverse-seared Mangalitsa pork chop with crackling, chips and buttered peas
+
+A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon steel pan, served with separate air-fried crackling, triple-cooked chips and petits pois with shallot and watercress.
+
+**Serves:** 2, sharing one 500g bone-in chop (scale up for larger portions)
+
+## Ingredients
+
+### Pork and crackling
+
+- 1 Mangalitsa pork chop, approximately 500g and 38mm (1½ inches) thick
+- The pork skin, removed from the chop
+- Fine sea salt
+- 1 clove of garlic, lightly crushed
+- 2 sprigs of thyme
+- 15g unsalted butter, optional
+- Dijon mustard, to serve
+
+### Triple-cooked chips
+
+- 500–600g Maris Piper potatoes
+- Neutral frying oil or beef dripping, enough for deep-frying
+- Sea salt
+
+### Buttered peas with shallot and watercress
+
+- 200g frozen petits pois
+- 1 small shallot, finely diced
+- 40g unsalted butter, divided into two 20g portions
+- 50ml chicken stock, preferably low-salt
+- 40g watercress, coarse stems removed
+- A small squeeze of lemon juice
+- Sea salt and freshly ground black pepper, to taste
+
+## Equipment
+
+- Oven and wire rack
+- Digital meat thermometer
+- Carbon steel frying pan (such as a De Buyer Mineral B)
+- Air fryer
+- Small saucepan with a lid
+- Deep fryer or a suitable heavy-based pan for the chips
+
+## Method
+
+### 1. Prepare the pork
+
+1. Pat the chop dry and season with sea salt. If time allows, leave it uncovered in the fridge for an hour or two.
+2. Leave the fat cap attached to the chop. Preheat the oven to 100°C.
+3. Place the chop on a wire rack over a tray. Insert a probe into the centre of the thickest part of the meat, avoiding the bone and large pockets of fat.
+4. Cook until the internal temperature reaches approximately 60°C. Allow roughly 45–70 minutes, but use temperature rather than time; starting temperature, thickness and oven accuracy will affect the cooking time.
+5. Proceed straight to the pan-finish stage below when the chop reaches 60°C.
+
+### 2. Prepare the triple-cooked chips
+
+1. Peel the potatoes and cut into thick, approximately 2cm chips. Rinse under cold water.
+2. Simmer gently in lightly salted water until tender and beginning to roughen at the edges, but still holding their shape.
+3. Carefully drain onto a wire rack. Cool, then refrigerate uncovered until cold and thoroughly dry.
+4. Fry in batches at 130°C for approximately 5–8 minutes, until a pale crust forms without significant browning.
+5. Drain onto a rack, cool and refrigerate again. Finish the chips just before serving at 180°C until golden and crisp. Drain and season with sea salt.
+
+Do not overcrowd the fryer, and ensure the chips are dry before putting them into hot fat.
+
+### 3. Make the crackling
+
+1. Trim excess fat from the underside of the detached skin, leaving approximately 5mm attached. Reserve the trimmings for rendering into lard.
+2. Pat the skin very dry. Score the skin at 5–10mm intervals, cutting through the rind but not all the way through the fat.
+3. Rub the skin with fine sea salt.
+4. Place skin-side up in the air fryer basket, in a single layer. Cut into smaller pieces if necessary so that it fits securely.
+5. Air fry at 160°C for approximately 20 minutes to render some of the fat.
+6. Increase to 200°C for a further 10–20 minutes, or until blistered and crisp. Check frequently and carefully drain accumulated fat if necessary, in accordance with the air fryer's instructions.
+7. Rest on a wire rack, uncovered, so the crackling retains its crispness.
+
+Times will vary according to the thickness of the skin. No additional oil is needed.
+
+### 4. Finish the pork in the pan
+
+1. Preheat the carbon steel pan to a surface temperature of approximately 150–160°C.
+2. Hold the chop fat-side down with tongs for 3–5 minutes, or until the fat is golden and well rendered.
+3. Raise the pan surface temperature to approximately 190–200°C. Sear both faces, turning as necessary for even browning and monitoring the internal temperature.
+4. Reduce the heat, add the thyme and garlic, and baste with the rendered pork fat. Add a small knob of unsalted butter if desired.
+5. Confirm the centre reaches 70°C for at least 2 minutes, or an equivalent safe combination of 65°C for at least 10 minutes. Use the probe to verify the temperature and hold time, including during resting. If necessary, return the chop to a low oven to complete the cooking.
+6. Rest briefly before carving into thick slices.
+
+The pan should be hot enough to colour the meat without burning the rendered fat or the butter. See the [Food Standards Agency's cooking time and temperature guidance](https://www.food.gov.uk/sites/default/files/media/document/prove-it.pdf).
+
+### 5. Make the buttered peas
+
+The important part is to use a small saucepan rather than a wide frying pan. The peas are shallow-braised, not boiled in a large quantity of stock.
+
+1. Sweat the finely diced shallot in 20g of butter over a very low heat for 10–15 minutes until completely soft and translucent, without browning.
+2. Add 50ml of chicken stock. Bring to a gentle simmer. This base can be made in advance and chilled if necessary.
+3. Just before serving, add the frozen petits pois. Cover and simmer for 3–4 minutes, stirring occasionally, until tender. Add a splash of water only if necessary.
+4. Remove the lid and allow any excess liquid to evaporate briefly. If there is still too much liquid, spoon some out rather than overcooking the peas.
+5. Fold through the watercress and allow it to wilt slightly.
+6. Remove from the heat and stir in the remaining 20g of cold butter, followed by a few drops of lemon juice. Taste before seasoning.
+
+The peas should be glossy, lightly coated in buttery cooking liquor and bright green, without a pool of stock on the plate.
+
+## Serving
+
+Carve the pork into thick slices and serve with the crackling, triple-cooked chips, buttered peas and a little Dijon mustard. A fried egg is optional, but the pork and crackling are rich enough on their own.
+
+A full-bodied white Burgundy should be an excellent accompaniment. Serve at around 12–13°C.
+
+## Notes for next time
+
+- The peas need only 50ml of stock for 200g of petits pois. Using a lot more stock made the previous version too wet.
+- Save the rendered Mangalitsa fat and use it to roast potatoes, fry eggs or cook chips another day.
+- The pork is not cured gammon; season accordingly.
+- This recipe uses a thermometer rather than fixed cooking times for the chop.
