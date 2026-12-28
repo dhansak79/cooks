@@ -14,3 +14,4 @@ A collection of recipes, cooking techniques and notes for next time.
 - [Mince and tatties](recipes/mince-and-tatties.md) — deeply browned beef, Rioja and porcini gravy, with buttery mashed potatoes.
 - [Prawn and beef tacos](recipes/prawn-and-beef-tacos.md) — spiced prawns or smoky, well-browned beef mince with soft corn tortillas, red cabbage, fresh pico de gallo and avocado crema.
 - [Reverse-seared Mangalitsa pork chop](recipes/mangalitsa-pork-chop.md) — with crackling, fried eggs, crispy chips and buttered peas with shallot and watercress.
+- [Toulouse sausage toad in the hole](recipes/toad-in-the-hole.md) — cooked in the Ninja Foodi, with riced potato mash, onion gravy and buttered peas.
