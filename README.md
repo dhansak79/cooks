@@ -12,7 +12,7 @@ A collection of recipes, cooking techniques and notes for next time.
 
 - [Chinese chicken curry with golden egg fried rice](recipes/chinese-chicken-curry-and-egg-fried-rice.md) — velveted chicken, chunky onions and a glossy takeaway-style curry sauce with jasmine egg fried rice.
 - [Low-temperature roast chicken](recipes/low-temperature-roast-chicken.md) — 10-hour aromatic brine, probe-controlled roasting, chicken-wing-infused brown butter, rich chicken gravy, goose-fat roast potatoes and honey-butter carrots.
-- [Mince and tatties](recipes/mince-and-tatties.md) — deeply browned beef, Rioja and porcini gravy, with buttery mashed potatoes.
+- [Mince on toasted sourdough](recipes/mince-on-sourdough.md) — deeply browned beef, Rioja and porcini gravy, fresh parsley and thick, crisp sourdough, with mince and tatties as a variation.
 - [Prawn and beef tacos](recipes/prawn-and-beef-tacos.md) — spiced prawns or smoky, well-browned beef mince with soft corn tortillas, red cabbage, fresh pico de gallo and avocado crema.
 - [Reverse-seared Mangalitsa pork chop](recipes/mangalitsa-pork-chop.md) — with crackling, fried eggs, crispy chips and buttered peas with shallot and watercress.
 - [Toulouse sausage toad in the hole](recipes/toad-in-the-hole.md) — cooked in the Ninja Foodi, with riced potato mash, onion gravy and buttered peas.

@@ -1,6 +1,8 @@
-# Mince and tatties with Rioja and porcini gravy
+# Mince on toasted sourdough with Rioja and porcini gravy
 
-Scottish mince and tatties with deeply browned beef, golden onions, red wine and porcini gravy, served over buttery mashed potatoes. Taking time to brown the beef, soften the onions and reduce the wine is what gives the gravy its depth.
+Deeply browned beef, golden onions, carrots and rich red wine and porcini gravy, piled onto thick slices of toasted sourdough and finished with fresh parsley. Taking time to brown the beef, soften the onions and reduce the wine is what gives the gravy its depth. The crisp sourdough soaks up the gravy and is the preferred way to serve the mince.
+
+<img src="images/mince-on-sourdough/finished-plate.jpg" alt="Beef mince with carrots and rich gravy piled onto toasted sourdough and finished with fresh parsley" width="420">
 
 **Serves:** 4
 
@@ -26,15 +28,11 @@ Scottish mince and tatties with deeply browned beef, golden onions, red wine and
 - A little neutral oil
 - Sea salt and freshly ground black pepper
 
-### Tatties
-
-- 1kg Maris Piper potatoes
-- 80g unsalted butter
-- Approximately 100ml whole milk, warmed
-- Sea salt
-
 ### To serve
 
+- 4 thick slices of sourdough (or more as needed)
+- A little unsalted butter, optional
+- Fresh parsley, roughly chopped
 - Buttered peas, optional
 
 ## Method
@@ -56,7 +54,7 @@ Scottish mince and tatties with deeply browned beef, golden onions, red wine and
 6. Pour in the Rioja, scraping the browned bits from the bottom of the pan. Simmer until the wine has reduced by approximately two-thirds.
 7. Gradually stir in the beef stock and the reserved porcini soaking liquid, leaving any grit behind.
 8. Return the mince and its juices to the pan and add the thyme and bay leaf.
-9. Simmer gently, uncovered, for 35–45 minutes, until the beef is cooked through, the carrots are tender and the gravy clings to the mince but is still loose enough to run into the mash.
+9. Simmer gently, uncovered, for 35–45 minutes, until the beef is cooked through, the carrots are tender and the gravy is rich and thick enough to cling to the mince and sit on the sourdough without flooding the plate. Reduce a little further if needed, or loosen with a splash of stock if it becomes too thick.
 
 ### 3. Finish the gravy
 
@@ -65,18 +63,31 @@ Scottish mince and tatties with deeply browned beef, golden onions, red wine and
 3. Add a few drops of sherry vinegar, taste and adjust the acidity if the gravy still tastes heavy.
 4. Season with salt to taste.
 
-### 4. Make the tatties
+### 4. Toast the sourdough
+
+1. Cut the sourdough into thick slices, approximately 2–3cm thick.
+2. Toast both sides until deeply golden and crisp at the edges, with a little chew left in the centre.
+3. Spread with a little unsalted butter if desired and serve while hot.
+
+## Serving
+
+Place a thick slice of toasted sourdough on each warm plate. Spoon the mince and gravy generously over the toast and finish with freshly chopped parsley. Serve immediately, with buttered peas alongside if desired.
+
+## Variation: mince and tatties
+
+For the traditional version, replace the sourdough with buttery mashed potatoes.
+
+- 1kg Maris Piper potatoes
+- 80g unsalted butter
+- Approximately 100ml whole milk, warmed
+- Sea salt
 
 1. Peel the potatoes and cut into even-sized chunks.
 2. Boil in salted water for 15–20 minutes, or until completely tender.
 3. Drain thoroughly and allow to steam dry for a couple of minutes.
 4. Pass the potatoes through a ricer if available, or mash until smooth.
 5. Fold in the butter, followed by enough warm whole milk to make a soft, creamy mash.
-6. Taste and adjust the seasoning.
-
-## Serving
-
-Spoon the mince and gravy generously over the buttery mash, with buttered peas alongside if desired.
+6. Taste and adjust the seasoning. Spoon the mince and gravy over the mash.
 
 ## Wine pairing
 
@@ -88,4 +99,4 @@ A red Côtes du Rhône, Rioja Crianza or Les Calcaires Pic Saint-Loup would also
 
 The mince and gravy can be made the day before. Cool promptly and refrigerate, then reheat gently until piping hot throughout, adding a splash of water if the gravy has thickened too much.
 
-If making ahead, leave the final Worcestershire, black pepper and sherry vinegar adjustments until reheating. Make the mash fresh just before serving.
+If making ahead, leave the final Worcestershire, black pepper and sherry vinegar adjustments until reheating. Toast the sourdough just before serving, or make the mash fresh if using the traditional variation.
