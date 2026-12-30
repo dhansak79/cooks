@@ -59,7 +59,7 @@ A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare
 3. Stir the crushed peppercorns and green peppercorns into the shallots.
 4. Take the pan off the heat. Add the measured Jack Daniel's from a separate cup, then return to a gentle heat and reduce until the harsh spirit aroma has softened. Keep the lid handy in case of ignition and avoid pouring spirits from the bottle over the hot pan.
 5. Add the beef stock and gently reduce the liquid by about half.
-6. Stir in the cream and bring to a gentle simmer until the sauce coats the back of a spoon. Taste and adjust the salt, especially if the stock or green peppercorns are salty. Keep warm over very low heat while finishing the steak, and stir in the resting juices just before serving if desired.
+6. Stir in the cream and simmer gently until the sauce thickens slightly but is still easy to pour over the steak. Dip a spoon into the sauce and draw a finger across the back of it. When the line stays clear, the sauce is ready. Taste before seasoning and add salt only if needed, as the reduced stock and brined green peppercorns may already provide enough. Keep warm over very low heat while finishing the steak, and stir in the resting juices just before serving if desired.
 
 The sauce follows [Andy Hearnden's peppercorn sauce](https://www.andy-cooks.com/blogs/recipes/peppercorn-sauce), with Jack Daniel's in place of brandy and the same ingredient quantities.
 
