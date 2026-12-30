@@ -67,6 +67,8 @@ The prawn version is adapted from Andy Hearnden's *Tacos de Camarón* and the be
 
 ### 1. Prepare the prawn filling
 
+<img src="images/prawn-and-beef-tacos/marinated-prawns.jpg" alt="Prawns coated in a reddish spice marinade in a mixing bowl" width="420">
+
 1. Mix the prawns with the minced garlic, ground coriander, paprika, Tajín (or Gran Luchito seasoning), black pepper and olive oil. Add a little salt to taste, taking into account any salt in the seasoning.
 2. Cover and marinate in the fridge for 1–2 hours.
 3. Once the tortillas and toppings are ready, heat the peanut oil in a large cast-iron frying pan over medium-high heat.
@@ -84,6 +86,8 @@ The prawn version is adapted from Andy Hearnden's *Tacos de Camarón* and the be
 
 ### 3. Make the pico de gallo
 
+<img src="images/prawn-and-beef-tacos/pico-de-gallo.jpg" alt="Fresh pico de gallo with diced tomatoes, cucumber, red onion and coriander" width="420">
+
 1. Combine the diced tomatoes, cucumber, jalapeño, red onion and chopped coriander in a bowl.
 2. Add the lime juice and salt and mix well.
 3. For the tequila variation, stir in 1 tsp of blanco tequila, adding a little more to taste (up to 2 tsp for this quantity). A little lime zest also works well.
@@ -93,10 +97,14 @@ The tequila adds a subtle grassy, peppery agave note that complements the lime a
 
 ### 4. Make the avocado crema
 
+<img src="images/prawn-and-beef-tacos/avocado-crema-ingredients.jpg" alt="Avocado, coriander and soured cream in a blender cup" width="320"> <img src="images/prawn-and-beef-tacos/avocado-crema.jpg" alt="Smooth green avocado crema ready to serve" width="320">
+
 1. Add the jalapeño, garlic, avocado, coriander leaves, lime juice and soured cream to a blender.
 2. Blend until smooth and creamy. Refrigerate until needed.
 
 ### 5. Toast the tortillas
+
+<img src="images/prawn-and-beef-tacos/toasted-tortilla.jpg" alt="A corn tortilla toasted until golden in a pan" width="420">
 
 1. Heat a large cast-iron pan and toast each tortilla on both sides.
 2. Stack the warm tortillas under a clean tea towel while you finish cooking the filling.
@@ -107,6 +115,12 @@ The tequila adds a subtle grassy, peppery agave note that complements the lime a
 2. Add a little finely shaved red cabbage.
 3. Add the hot filling (around 3 prawns per taco if using the prawn mix, or a generous spoonful of seasoned beef).
 4. Finish with a generous spoonful of pico de gallo and fresh coriander if desired.
+
+## Drinks pairing
+
+Serve with a margarita with a salted rim and a wedge of lime.
+
+<img src="images/prawn-and-beef-tacos/margaritas.jpg" alt="Two margaritas with salted rims and lime wedges" width="420">
 
 ## Notes and variations
 
