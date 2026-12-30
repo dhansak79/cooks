@@ -138,6 +138,8 @@ The total cooking time and final temperatures in each part of the chicken are wo
 
 ### 5. Prepare the chicken-wing-infused brown butter
 
+<img src="images/low-temperature-roast-chicken/chicken-wing-brown-butter.jpg" alt="Chicken wing pieces and fresh thyme infusing browned butter for the final chicken skin finish" width="420">
+
 1. Melt unsalted butter in a frying pan and add the two extra chopped chicken wings.
 2. Cook over a moderate heat, stirring and turning the wing pieces, until they are golden and cooked through and the butter has developed a nutty, toasted aroma and golden-brown milk solids. Check the thickest parts of the wing meat reach at least 70°C for 2 minutes and avoid burning the butter.
 3. Add crushed garlic and thyme, then remove the pan from the heat and let the aromatics infuse.
