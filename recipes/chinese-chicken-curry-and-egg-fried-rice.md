@@ -24,6 +24,8 @@ A Chinese takeaway-style chicken curry with golden, velveted chicken breasts, ch
 - Approximately 300ml water, plus more as required
 - 1 tbsp groundnut oil
 
+<img src="images/chinese-chicken-curry-and-egg-fried-rice/goldfish-curry-sauce-concentrate.png" alt="Goldfish Brand Chinese Curry Sauce Concentrate, 405g tub" width="420">
+
 ### Egg fried rice
 
 - 200g M&S Thai Hom Mali jasmine rice
