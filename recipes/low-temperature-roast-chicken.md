@@ -84,6 +84,8 @@ A whole chicken given a 10-hour aromatic brine and 24 hours to dry in the fridge
 
 ### 1. Prepare and brine the chicken
 
+<img src="images/low-temperature-roast-chicken/aromatic-brine.jpg" alt="Aromatic chicken brine with lemons, garlic, fresh parsley, bay leaves and peppercorns" width="420">
+
 1. Remove the wings at the shoulder joints and reserve them for the gravy. Chop them at the joints into smaller pieces and keep them refrigerated.
 2. Lift the skin at the neck opening, locate the wishbone and carefully use a small knife to free the bone from the surrounding flesh. Remove it intact if possible. This makes carving the breasts considerably easier later.
 3. Make a 5% brine using 50g of salt for every litre of water. Add the garlic, halved lemons, bay leaves, thyme, peppercorns, parsley and honey. Stir until the salt dissolves. Warm a little of the water if needed, then chill the complete brine to fridge temperature before adding the raw chicken. The salt helps the meat retain moisture, while the aromatics flavour the bird and the honey helps the skin brown during the final grill finish.
