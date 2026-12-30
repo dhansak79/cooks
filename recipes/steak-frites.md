@@ -47,9 +47,10 @@ A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare
 ### 1. Reverse-sear the sirloin at 93°C
 
 1. Use a thick, intact, unrolled piece of sirloin that has not been mechanically tenderised or injected. Pat dry and season all over with sea salt. If time allows, salt it an hour or two beforehand and leave uncovered in the fridge.
-2. Preheat the oven to **93°C**. Place the sirloin on a wire rack over a tray and insert a clean probe into the centre of the thickest part of the meat, clear of the fat cap.
-3. Roast gently until the centre reaches **43–45°C**, with **44°C** as the initial pull target. Check the temperature and the rate of rise as the steak approaches 40°C. Thickness and starting temperature will determine the cooking time.
-4. Prepare the sauce and chips while the steak cooks. Have the frying pan hot as the steak reaches its pull temperature, then proceed directly to the pan finish.
+2. Preheat the oven to **93°C**. Place the sirloin on a wire rack over a tray and insert a clean probe into the centre of the thickest part of the meat, clear of the fat cap. Set the first probe alarm to **35°C**.
+3. At **35°C internal**, reduce the oven setting to **80°C** to slow the final approach and minimise the temperature gradient through the steak. The core will continue to rise as the oven and outer layers cool. Set the next alarm to **43°C** and watch the rate of rise closely.
+4. Aim to pull the steak at **43–44°C**. Keep the steak actively cooking throughout this brief lower-temperature stage. If the temperature stalls, return the oven to 93°C. Thickness and starting temperature will determine the cooking time.
+5. Prepare the sauce and chips while the steak cooks. Have the frying pan hot as the steak reaches its pull temperature, then proceed directly to the pan finish.
 
 ### 2. Make the peppercorn sauce
 
@@ -86,12 +87,15 @@ This is the same chips method as the [Mangalitsa pork chop](mangalitsa-pork-chop
 
 | Stage | Target |
 | --- | --- |
-| Oven | 93°C |
-| Pull from oven | 43–45°C internal (start with 44°C) |
+| Initial oven temperature | 93°C |
+| First probe alarm | 35°C internal, reduce oven to 80°C |
+| Pull from oven | 43–44°C internal |
 | Finish pan sear and basting | Approximately 48–49°C internal |
 | Final rested temperature | 50–52°C (rare) |
 
 These are initial cooking targets to refine after the first cook. The finished temperature sits in the rare range of 49–54°C. Reserve the rare method for intact whole-muscle beef and fully sear every exterior surface, including the ends and fat cap. For guests who need thoroughly cooked meat, use a safe fully cooked temperature instead. See [ThermoWorks' steak temperature guide](https://blog.thermoworks.com/steak-temps-getting-it-right/) and the [Food Standards Agency's cooking guidance](https://www.food.gov.uk/sites/default/files/media/document/cooking-safely.pdf).
+
+The 35°C alarm is a cooking control point. It is within the FSA's 8–63°C bacterial growth range, so avoid extending the cooking unnecessarily or holding the steak partially cooked. For rare intact beef, thorough surface cooking is essential. The final internal temperature is a doneness target rather than a bacterial kill temperature. See the [FSA's temperature guidance](https://www.food.gov.uk/print/pdf/node/1387#page=2).
 
 ## Cooking order and serving
 
