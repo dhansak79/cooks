@@ -46,6 +46,8 @@ Deeply browned beef, golden onions, carrots and rich red wine and porcini gravy,
 
 ### 2. Build the gravy
 
+<img src="images/mince-on-sourdough/mince-and-gravy.jpg" alt="Browned beef mince, carrots, onions and porcini simmering in a rich Rioja gravy" width="420">
+
 1. Leave approximately a tablespoon of rendered beef fat in the pan.
 2. Cook the onions over medium-low heat for 15–20 minutes, until soft and deep golden. If the browned bits on the bottom of the pan start getting too dark, loosen them with a splash of water.
 3. Remove the soaked porcini from their liquor, reserving the liquid. Finely chop the mushrooms and add them to the pan with the carrots. Cook for 5 minutes.
