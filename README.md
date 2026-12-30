@@ -10,6 +10,7 @@ A collection of recipes, cooking techniques and notes for next time.
 
 ### Main courses
 
+- [Chinese chicken curry with golden egg fried rice](recipes/chinese-chicken-curry-and-egg-fried-rice.md) — velveted chicken, chunky onions and a glossy takeaway-style curry sauce with jasmine egg fried rice.
 - [Low-temperature roast chicken](recipes/low-temperature-roast-chicken.md) — 10-hour aromatic brine, probe-controlled roasting, chicken-wing-infused brown butter, rich chicken gravy, goose-fat roast potatoes and honey-butter carrots.
 - [Mince and tatties](recipes/mince-and-tatties.md) — deeply browned beef, Rioja and porcini gravy, with buttery mashed potatoes.
 - [Prawn and beef tacos](recipes/prawn-and-beef-tacos.md) — spiced prawns or smoky, well-browned beef mince with soft corn tortillas, red cabbage, fresh pico de gallo and avocado crema.
