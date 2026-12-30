@@ -8,7 +8,7 @@ A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare
 
 ### Sirloin
 
-- 1 large, thick piece of boneless sirloin, approximately 500–700g, with its fat cap attached
+- 1 large, thick piece of boneless sirloin, approximately 500–700g, with its fat cap attached (ideally dry-aged, as in the first cook)
 - Fine sea salt
 - A little beef tallow or neutral high-smoke-point oil
 - 25–30g unsalted butter
@@ -54,7 +54,7 @@ A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare
 
 ### 2. Make the peppercorn sauce
 
-1. In a dry saucepan on medium heat, toast the black and pink peppercorns for 3–5 minutes, until aromatic. Transfer to a mortar and crush coarsely.
+1. In a dry saucepan on medium heat, aim for a pan surface temperature of approximately **140–150°C** as a starting point. Toast the black and pink peppercorns for 3–5 minutes, shaking the pan frequently. Transfer to a mortar as soon as they are aromatic, before they begin to smoke, and crush coarsely.
 2. Melt the butter with the oil in the saucepan. Add the finely diced shallots and a pinch of salt. Sweat gently for 3–4 minutes until soft.
 3. Stir the crushed peppercorns and green peppercorns into the shallots.
 4. Take the pan off the heat. Add the measured Jack Daniel's from a separate cup, then return to a gentle heat and reduce until the harsh spirit aroma has softened. Keep the lid handy in case of ignition and avoid pouring spirits from the bottle over the hot pan.
@@ -78,10 +78,10 @@ This is the same chips method as the [Mangalitsa pork chop](mangalitsa-pork-chop
 
 1. Remove the oven probe and pat away any surface moisture. Heat the carbon steel pan to approximately 170–180°C.
 2. Hold the steak fat-side down with tongs for 2–3 minutes to render and colour the fat cap. If the fat is already well rendered, shorten this stage.
-3. Raise the pan temperature towards 210–220°C and add a little beef tallow or neutral oil if needed. Sear the broad faces for approximately 45–60 seconds each, until deeply browned. Sear every remaining edge and end of the piece as well.
-4. Turn the heat down, add the unsalted butter, thyme and optional halved shallot. Tilt the pan and spoon the foaming butter over the steak for about 30–45 seconds, turning once. Use the lower heat to keep the butter and herbs from burning.
+3. Raise the pan temperature towards 210–220°C and add a little beef tallow or neutral oil if needed. Sear the broad faces until deeply browned, turning every 20–30 seconds to minimise the grey band. Start with approximately 45–60 seconds total per face, adjusting for the crust and core temperature. Sear every remaining edge and end of the piece as well.
+4. Turn the heat down, add the unsalted butter, thyme and optional halved shallot. Tilt the pan and spoon the foaming butter over the steak for the final 15–20 seconds. Use the lower heat to keep the butter and herbs from burning.
 5. Check the centre with an instant-read thermometer. Aim to finish the pan stage at **48–49°C** and let the residual heat bring the steak to **50–52°C** for rare. If needed, give it further brief turns in the pan while monitoring the core.
-6. Rest on a warm plate or board for 5–10 minutes, loosely covered if needed. Monitor the internal temperature during the rest, particularly with a heavy piece of sirloin, as carryover may be greater.
+6. Rest the large sirloin whole on a warm plate or board for approximately 10–15 minutes, loosely covered if needed. Monitor the internal temperature during the rest and carve once the temperature has peaked and settled.
 
 ## Temperature targets
 
@@ -104,7 +104,16 @@ The 35°C alarm is a cooking control point. It is within the FSA's 8–63°C bac
 - Sear and baste the sirloin, then finish the chips and gently rewarm the peppercorn sauce while the meat rests.
 - Carve the sirloin across the grain into thick slices. Season with a little flaky sea salt and serve with the hot chips and peppercorn sauce on the side.
 
+## Notes from the first cook (in progress)
+
+- The sirloin was dry-aged in a Himalayan salt fridge. The beef and its fat gave off a very creamy, peppery aroma when the probe read just 17°C, before any peppercorn sauce or basting butter had been prepared.
+- Starting core temperature was 6°C. In the 93°C oven, it reached 25°C after approximately 30 minutes, an average increase of about 0.63°C per minute.
+- Although the planned probe alarm was 35°C, the oven setting was reduced to 50°C at 38°C internal. As the core continued to climb to 39°C, the oven door was opened to release stored heat. The reported oven temperature fell to 47°C, but the core continued gradually through 40°C, 41°C, 42°C and finally 43°C with the door still open. The rate of rise appeared to slow towards the end.
+- This demonstrated the continuing transfer of heat from the outer layers after reducing the oven temperature. The gentler planned 80°C reduction is the starting method for the next cook. The 50°C adjustment is a record of what happened during this cook.
+- At 43°C, the accompaniments were still approximately 30 minutes from ready. The actual searing, basting, resting temperatures and final result are still to be recorded.
+
 ## Notes for next time
 
 - Record the sirloin's weight and thickness, the time in the oven, the temperature before and after searing, and the final rested temperature to refine the reverse-sear targets.
+- Begin the peppercorn sauce and chip preparation early in the oven stage so they are nearly ready when the sirloin reaches the 35°C alarm.
 - Thyme and butter are the main steak aromatics. The shallot in the basting butter is optional, as the sauce already contains shallots.
