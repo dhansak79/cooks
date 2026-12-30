@@ -1,6 +1,6 @@
 # Reverse-seared sirloin steak frites with peppercorn sauce
 
-A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare centre, then seared whole and basted with butter and thyme. Served sliced across the grain with crispy beef-tallow chips and a creamy three-peppercorn and brandy sauce adapted from Andy Hearnden's recipe.
+A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare centre, then seared whole and basted with butter and thyme. Served sliced across the grain with crispy beef-tallow chips and a creamy three-peppercorn sauce made with Jack Daniel's Tennessee whiskey, adapted from Andy Hearnden's recipe.
 
 **Serves:** 2 generously, assuming a 500–700g piece of sirloin. The sauce quantities make 6 portions and can be halved if preferred.
 
@@ -30,7 +30,7 @@ A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare
 - Fine sea salt
 - 1 tbsp neutral oil
 - 50g unsalted butter
-- 100ml brandy
+- 100ml Jack Daniel's Tennessee whiskey
 - 250ml beef stock, preferably low-salt
 - 100ml double cream
 
@@ -56,11 +56,11 @@ A large, thick piece of sirloin cooked gently at 93°C to achieve an evenly rare
 1. In a dry saucepan on medium heat, toast the black and pink peppercorns for 3–5 minutes, until aromatic. Transfer to a mortar and crush coarsely.
 2. Melt the butter with the oil in the saucepan. Add the finely diced shallots and a pinch of salt. Sweat gently for 3–4 minutes until soft.
 3. Stir the crushed peppercorns and green peppercorns into the shallots.
-4. Take the pan off the heat. Add the measured brandy from a separate cup, then return to a gentle heat and reduce until the harsh spirit aroma has softened. Keep the lid handy in case of ignition and avoid pouring spirits from the bottle over the hot pan.
+4. Take the pan off the heat. Add the measured Jack Daniel's from a separate cup, then return to a gentle heat and reduce until the harsh spirit aroma has softened. Keep the lid handy in case of ignition and avoid pouring spirits from the bottle over the hot pan.
 5. Add the beef stock and gently reduce the liquid by about half.
 6. Stir in the cream and bring to a gentle simmer until the sauce coats the back of a spoon. Taste and adjust the salt, especially if the stock or green peppercorns are salty. Keep warm over very low heat while finishing the steak, and stir in the resting juices just before serving if desired.
 
-The sauce follows [Andy Hearnden's peppercorn sauce](https://www.andy-cooks.com/blogs/recipes/peppercorn-sauce), using the original ingredient quantities and a gentle brandy reduction.
+The sauce follows [Andy Hearnden's peppercorn sauce](https://www.andy-cooks.com/blogs/recipes/peppercorn-sauce), with Jack Daniel's in place of brandy and the same ingredient quantities.
 
 ### 3. Prepare the crispy oven chips
 
