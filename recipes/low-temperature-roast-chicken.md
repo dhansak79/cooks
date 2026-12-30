@@ -2,6 +2,8 @@
 
 A whole chicken given a 10-hour aromatic brine and 24 hours to dry in the fridge, started at 220°C for 10 minutes, then gently cooked by controlling the oven temperature in response to the internal temperature of the meat. The aim is to bring the breast and thigh meat to almost the same temperature throughout, then crisp the skin under a hot grill with chicken-wing-infused brown butter. A mirepoix and extra chicken wings roast beneath the bird to form the basis of a very rich gravy.
 
+<img src="images/low-temperature-roast-chicken/roast-chicken.jpg" alt="Whole roast chicken with golden, crisp skin resting on a wire rack" width="420">
+
 **Serves:** 4 (depending on the size of the chicken)
 
 **Advance preparation:** 10 hours brining, followed by 24 hours drying in the fridge. Start approximately a day and a half before you plan to cook.
@@ -140,6 +142,8 @@ The total cooking time and final temperatures in each part of the chicken are wo
 4. Strain the brown butter into a clean bowl and reserve it for the final grill finish and the last brush before carving.
 
 ### 6. Prepare the potatoes
+
+<img src="images/low-temperature-roast-chicken/goose-fat-roast-potatoes.jpg" alt="Golden goose-fat roast potatoes with crisp, roughened surfaces" width="420">
 
 1. While the chicken is cooking, peel the potatoes and cut into generous chunks. Parboil in salted water until the outsides are tender enough to roughen and the potatoes still hold their shape.
 2. Drain thoroughly and shake vigorously in the colander to create a very rough surface. Allow the potatoes to steam dry and cool to room temperature while the chicken finishes. Refrigerate them if preparing well in advance.
