@@ -54,7 +54,7 @@ A thick, bone-in Mangalitsa pork chop, slowly cooked and finished in a carbon st
 
 With a single air fryer, **make the crackling first**. It can cool uncovered on a rack and be served at room temperature (or eaten as a starter). Prepare the shallot and stock base and microwave the chips in advance. Allow the chips to steam dry while the crackling cooks.
 
-Start the pork's oven stage when the crackling is well underway, rather than trying to finish both at the same time. Allow about 15 minutes of air-frying for the chips, starting them once the crackling is out of the basket. Aim to render and sear the pork during the final few minutes of the chips' cooking time, then finish the peas and fry the eggs while the pork rests.
+Start the pork's oven stage when the crackling is well underway, rather than trying to finish both at the same time. Allow about 15 minutes of air-frying for the chips, starting them once the crackling is out of the basket. Aim to render and sear the pork during the final few minutes of the chips' cooking time, then finish the peas and fry the eggs while the pork rests. For thinner chops, use the pan-only alternative below and start cooking them after the first 5-minute stint of air-frying the chips.
 
 The core temperature determines the pork's cooking schedule; the timings for the accompaniments are approximate. If the pork finishes cooking sooner than expected, use the brief hot-holding option below.
 
@@ -107,6 +107,19 @@ Times will vary according to the thickness of the skin. No additional oil is nee
 7. If holding briefly after the pork has reached the required safe time and temperature, the oven can be reduced to approximately 70°C, provided its actual temperature is verified. This reduces further cooking while the accompaniments are finished. Carve into thick slices only after the required cooking time and temperature have been verified.
 
 The pan should be hot enough to colour the meat without burning the rendered fat or the butter. See the [Food Standards Agency's cooking time and temperature guidance](https://www.food.gov.uk/sites/default/files/media/document/prove-it.pdf).
+
+### Alternative for thinner bone-in chops (19–20mm)
+
+Larger bone-in chops that are around half the thickness of the original 38mm chop will heat through quickly. For these, replace the oven preparation and pan-finish stages (steps 1 and 4) with the following method. Cook the crackling, chips, peas and eggs as usual.
+
+1. Pat the chops dry and season with sea salt. Leave the fat caps attached and use a carbon steel frying pan large enough for the chops to sit flat without crowding. Cook in batches if necessary.
+2. Preheat the pan to approximately **170–180°C**. Hold the chops fat-side down with tongs for about 2–4 minutes, until the fat is golden and beginning to soften.
+3. Raise the pan surface temperature to **200–210°C**. Sear the faces for about 45–60 seconds each initially, turning as needed to develop an even golden crust.
+4. Reduce the pan temperature to **150–160°C**. Add the garlic, thyme and optional butter, baste and continue turning the chops gently until cooked through. Check each chop frequently with an instant-read thermometer inserted horizontally through the side, with the tip in the centre of the meat and clear of the bone and fat.
+5. Aim for a core temperature of **70°C for at least 2 minutes**. Thin chops have less carryover cooking than thick ones, so monitor the full time at or above 70°C. If the temperature falls below the target before the required time has elapsed, return the chop to gentle heat to complete cooking.
+6. Rest briefly on a warm plate for 3–5 minutes, finishing the peas and fried eggs during the rest. Serve each chop whole or carved off the bone, depending on its size.
+
+The pan temperatures and timings are starting points for this thinner cut. The [FSA's core temperature guidance](https://www.food.gov.uk/sites/default/files/media/document/prove-it.pdf) applies to both cooking methods.
 
 ### 5. Make the buttered peas
 
